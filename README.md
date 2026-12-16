@@ -9,8 +9,11 @@
 </p>
 
 <p align="center">
+  <a href="https://samuel-otero.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-samuel--otero.github.io-FF551A?style=flat-square&logo=googlechrome&logoColor=0B0B0D" alt="Portfolio" />
+  </a>
   <a href="mailto:samueld.otero29@gmail.com">
-    <img src="https://img.shields.io/badge/Email-samueld.otero29%40gmail.com-FF551A?style=flat-square&logo=gmail&logoColor=0B0B0D" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-samueld.otero29%40gmail.com-0B0B0D?style=flat-square&logo=gmail&logoColor=FF551A" alt="Email" />
   </a>
   <a href="https://github.com/Samuel-Otero">
     <img src="https://img.shields.io/badge/GitHub-Samuel--Otero-0B0B0D?style=flat-square&logo=github&logoColor=F4F3EF" alt="GitHub" />
